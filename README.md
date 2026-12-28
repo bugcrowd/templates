@@ -84,6 +84,21 @@ Use this section to demonstrate clearly the effect of the vulnerability. However
 
 ```
 
+### Keeping personal data out of attachments
+
+A screenshot can show the right result and still include a name in the account menu or a private message in a notification. Capture only the relevant part of the window. For a log, copy the few lines the reviewer needs into a new plain text file.
+
+For example, suppose an export lists six rows but the downloaded file contains five. With synthetic data, the reviewer can compare the two counts without seeing any of the rows:
+
+```text
+14:02:10 UTC  Export A  Summary   6 data rows
+14:02:12 UTC  Export A  CSV       5 data rows (header excluded)
+```
+
+Use the same label for the same export in both places. If you replace a label, say so and leave the observed values unchanged.
+
+Open the exact file you plan to attach. Check the filename, visible content and metadata for personal information. If the file contains private data you cannot safely remove, leave it out.
+
 ## Example
 
 This is an example template:
